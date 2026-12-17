@@ -7,7 +7,7 @@ name = "tsi"
 version = "0.0.1"
 description = "Trustworthy Scientific Inference"
 readme = "README.md"  # This now includes the readme directly
-requires-python = ">=3.11"
+requires-python = ">=3.11,<3.12"
 keywords = [
     "trustworthy scientific inference",
     "likelihood-free",
@@ -16,9 +16,12 @@ keywords = [
     "parameter estimation",
     "confidence sets"
 ]
-# license = {text = ""}
+license = {file = "LICENSE"}
 authors = [
-    # {name = "", email = ""}
+    {name = "James Carzon"},
+    {name = "Josh Ingram"},
+    {name = "Luca Masserano"},
+    {name = "Alex Shen"},
 ]
 dependencies = []
 
